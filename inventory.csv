@@ -863,7 +863,7 @@ MGT01122-BLC,MINI GT Ford Mustang Mach 1 1971 - Race Red - Chase,out_of_stock,ht
 PR640182C,Pop Race Shelby Mustang GT500 - Red - Chase,out_of_stock,https://downskale.com/products/pop-race-shelby-mustang-gt500-red-chase
 KHMG249,Kaido House Nissan Skyline 2000GT-R (KPGC10) Cortez V1,in_stock,https://downskale.com/products/kaido-house-x-mini-gt-nissan-skyline-2000gt-r-kpgc10-cortez-v1
 KHMG251,Kaido House Nissan Silvia S13-R Circuit Spec V1,in_stock,https://downskale.com/products/kaido-house-x-mini-gt-nissan-silvia-s13-r-circuit-spec-v1
-KHMG261,Kaido House Volkswagen T1 GReddy Pickup V1,in_stock,https://downskale.com/products/kaido-house-x-mini-gt-volkswagen-t1-greddy-pickup-v1
+KHMG261,Kaido House Volkswagen T1 GReddy Pickup V1,out_of_stock,https://downskale.com/products/kaido-house-x-mini-gt-volkswagen-t1-greddy-pickup-v1
 KHMG252,Kaido House Toyota AE86 KAIDO STAR V2,preorder,https://downskale.com/products/kaido-house-x-mini-gt-kaido-star-v2
 KHMG192C,Kaido House Chevrolet Silverado Dually Vintage Spec V1 - Chase,out_of_stock,https://downskale.com/products/kaido-house-chevrolet-silverado-dually-vintage-spec-v1-chase
 KHMG180C,Kaido House Toyota AE86 Sprinter Trueno Kaido Street V1 - White - Chase,out_of_stock,https://downskale.com/products/kaido-house-toyota-ae86-sprinter-trueno-kaido-street-v1-white-chase
@@ -1593,7 +1593,7 @@ M65063,MotorHelix Honda Civic Type R (EK9) CHRNCLS x EXCEED - Blue,in_stock,http
 M65152,MotorHelix Honda S2000 J's Racing - Apex Blue Pearl,in_stock,https://downskale.com/products/motorhelix-honda-s2000-js-racing-apex-blue-pearl
 M65145,MotorHelix Honda S2000 J's Racing - Moon Rock Metallic,in_stock,https://downskale.com/products/motorhelix-honda-s2000-js-racing-moon-rock-metallic
 M64025,MotorHelix Mitsubishi Lancer Evolution IV GSR - Kansai Livery White,in_stock,https://downskale.com/products/motorhelix-mitsubishi-lancer-evolution-iv-gsr-kansai-livery-white
-M65810,MotorHelix Honda Integra Type R (DC5) Mugen - Yellow,in_stock,https://downskale.com/products/motorhelix-honda-integra-type-r-dc5-mugen-yellow
+M65810,MotorHelix Honda Integra Type R (DC5) Mugen - Yellow,out_of_stock,https://downskale.com/products/motorhelix-honda-integra-type-r-dc5-mugen-yellow
 M62205,MotorHelix Porsche RWB 993 Army Girl with Engine Display,out_of_stock,https://downskale.com/products/motorhelix-porsche-rwb-993-army-girl-with-engine-display
 T64G-077-YL-B,Tarmac Works Mitsubishi Lancer Evolution VII GSR - Yellow,preorder,https://downskale.com/products/tarmac-works-mitsubishi-lancer-evolution-vii-gsr-yellow
 T64G-077-01RS07-B,Tarmac Works Mitsubishi Lancer Evolution WRC Rallye Sanremo Rallye d’Italia 2001 Tommi Mäkinen / Risto Mannisenmäki - Red,preorder,https://downskale.com/products/tarmac-works-mitsubishi-lancer-evolution-wrc-rallye-sanremo-rallye-d-italia-2001-tommi-makinen-risto-mannisenmaki-red
@@ -1714,6 +1714,11 @@ PR640556,Pop Race Mercedes-AMG GT3 Evo Uno Racing NO.71 China GT Race 1,preorder
 PR640595,Pop Race LB-ER34 Super Silhouette White Yellow,preorder,https://downskale.com/products/pop-race-lb-er34-super-silhouette-white-yellow
 PR640599,Pop Race Pandem Pocket Bunny 34 - White,preorder,https://downskale.com/products/pop-race-pandem-pocket-bunny-34-white
 PR640617,Pop Race LB-Super Silhouette 15 White Pink,preorder,https://downskale.com/products/pop-race-lb-super-silhouette-15-white-pink
+T64-062-26SH,Tarmac Works Mercedes-AMG GT3 Shanghai 8 Hours Initial D Presentation Special Edition (The 2026 Shanghai 8 Hours Exclusive Model),in_stock,https://downskale.com/products/tarmac-works-mercedes-amg-gt3-shanghai-8-hours-initial-d-presentation-special-edition-the-2026-shanghai-8-hours-exclusive-model
+IN64-A80TS-TAS26,Inno64 Toyota Supra A80 Top Secret Tokyo Auto Salon 2026 Event Edition,in_stock,https://downskale.com/products/inno64-toyota-supra-a80-top-secret-tokyo-auto-salon-2026-event-edition
+IN64-LBWKR35-ACGHK26,Inno64 LB Silhouette Works GT 35GT-RR Mai Shiranui ACGHK 2026 Event Edition,in_stock,https://downskale.com/products/inno64-lb-silhouette-works-gt-35gt-rr-mai-shiranui-acghk-2026-event-edition
+IN64-RWB930-DCM,Inno64 RWB 930 Matt White Diecast Con Madrid 2026 Event Edition,out_of_stock,https://downskale.com/products/inno64-rwb-930-matt-white-diecast-con-madrid-2026-event-edition
+T64-043-SEAN,Tarmac Works Audi R8 LMS GT3 evo II Sean Wotherspoon Special Edition,in_stock,https://downskale.com/products/tarmac-works-audi-r8-lms-gt3-evo-ii-sean-wotherspoon-special-edition
 T64-098-TAS,Tarmac Works LB-Silhouette WORKS GT Miura Tokyo Auto Salon 2025 - White,preorder,https://downskale.com/products/tarmac-works-lb-silhouette-works-gt-miura-tokyo-auto-salon-2025-white
 T64-084-26DTM91,Tarmac Works Porsche 911 GT3 R DTM Champion 2026 Thomas Preining – Yellow - White,preorder,https://downskale.com/products/tarmac-works-porsche-911-gt3-r-dtm-champion-2026-thomas-preining-yellow-white
 T64-084-26DTM90,Tarmac Works Porsche 911 GT3 R DTM 2026 Ricardo Feller - Green,preorder,https://downskale.com/products/tarmac-works-porsche-911-gt3-r-dtm-2026-ricardo-feller-green
@@ -1728,3 +1733,6 @@ IN64-R34PB-TASMY26,"Inno64 Pandem Rocket Bunny ""Pocket Bunny R34"" (TASM26) - M
 T64G-083-SC-B,Tarmac Works Porsche 928S Safety Car - White,in_stock,https://downskale.com/products/tarmac-works-porsche-928s-safety-car-white
 T64G-088-BL-B,Tarmac Works URAS Skyline ER34 - Blue,in_stock,https://downskale.com/products/tarmac-works-uras-skyline-er34-blue
 T64G-086-BL-B,Tarmac Works Ford Mustang GTD - Blue,in_stock,https://downskale.com/products/tarmac-works-ford-mustang-gtd-blue
+IN64-ZL86-TASMY26,"Inno64 Autobacs ZL86 ""Zen Low x Ayrton Low"" TASMY 2026 Exclusive",in_stock,https://downskale.com/products/inno64-autobacs-zl86-zen-low-x-ayrton-low-tasmy-2026-exclusive
+IN64-LBMIURA-03-USAT26,Inno64 USA Miami 2026 LB-Silhouette Works Lamborghini Miura GT (Chase of Chase!),in_stock,https://downskale.com/products/inno64-usa-miami-los-angeles-tour-2026-lb-silhouette-works-lamborghini-miura-gt-blue
+IN64-RWB997-CDE26,"Inno64 RWB 997 ""Musashi Yamato"" CDX Exclusive (Chance of Chase!)",in_stock,https://downskale.com/products/inno64-rwb-997-musashi-yamato-cdx-exclusive
